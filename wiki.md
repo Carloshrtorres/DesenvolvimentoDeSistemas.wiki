@@ -1,0 +1,1 @@
+![](https://prnt.sc/1v33ht0)![Especificação de caso de uso](https://prnt.sc/1v33ht0)
