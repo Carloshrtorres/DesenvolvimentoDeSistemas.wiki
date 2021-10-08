@@ -1,1 +1,1 @@
-![](https://prnt.sc/1v33ht0)file:///D:/Downloads/Untitled%20Diagram.drawio%20(13).png
+![](https://prnt.sc/1v33ht0)
