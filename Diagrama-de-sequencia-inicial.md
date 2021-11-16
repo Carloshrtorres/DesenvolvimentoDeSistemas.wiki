@@ -1,1 +1,0 @@
-[Diagrama de sequencia inicial](https://prnt.sc/1zqolq1)
