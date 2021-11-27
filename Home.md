@@ -1,4 +1,4 @@
-* [Diagrama de sequencia detalhado](https://prnt.sc/20j6zh2)
+* [Diagrama de sequencia detalhado "comprar passagem"](https://prnt.sc/20xgszq)
 * [Diagrama de classes de projeto](https://prnt.sc/20xgno7)
 * [Diagrama de sequencia inicial](https://prnt.sc/1zqolq1)
 * [Especificação de caso de uso](https://prnt.sc/1v33ht0)
